@@ -41,26 +41,59 @@ I care about more than getting a feature to work. I value readable code, thought
 
 <div align="center">
 
-### Frontend
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,preact,vite&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, React, Preact and Vite" />
+<p><b>💻 Frontend Development</b></p>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,preact,vite&theme=dark" alt="HTML5, CSS3, JavaScript, TypeScript, React, Preact and Vite" />
 
-### Backend & Databases
-<img src="https://skillicons.dev/icons?i=nodejs,express,php,mongodb,mysql&theme=dark" alt="Node.js, Express, PHP, MongoDB and MySQL" />
+<p><b>⚙️ Backend Development</b></p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,php&theme=dark" alt="Node.js, Express and PHP" />
 
-### Tools & Platforms
+<p><b>🗄️ Databases & Data Layer</b></p>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql&theme=dark" alt="MongoDB and MySQL" />
+
+<p><b>🛠️ Developer Tools & Platforms</b></p>
 <img src="https://skillicons.dev/icons?i=git,github,githubactions,postman,vercel,vscode&theme=dark" alt="Git, GitHub, GitHub Actions, Postman, Vercel and Visual Studio Code" />
 
 </div>
 
+<div align="center">
+
+**🔐 Security & API Engineering**
+
+<img src="https://img.shields.io/badge/JWT-Authentication-7C3AED?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT authentication" />
+<img src="https://img.shields.io/badge/bcrypt-Password_Hashing-0F766E?style=for-the-badge" alt="bcrypt password hashing" />
+<img src="https://img.shields.io/badge/RBAC-Authorization-2563EB?style=for-the-badge" alt="Role-based access control" />
+<img src="https://img.shields.io/badge/REST-API_Design-0891B2?style=for-the-badge" alt="REST API design" />
+
+**🔌 Integrations & Real-Time Features**
+
+<img src="https://img.shields.io/badge/Socket.IO-Real--Time-111827?style=for-the-badge&logo=socketdotio&logoColor=white" alt="Socket.IO" />
+<img src="https://img.shields.io/badge/Gemini_API-AI_Integration-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini API integration" />
+<img src="https://img.shields.io/badge/Third--Party-API_Integrations-0F766E?style=for-the-badge" alt="Third-party API integrations" />
+
+**🧩 Engineering Practices**
+
+<img src="https://img.shields.io/badge/Modular-Architecture-7C3AED?style=for-the-badge" alt="Modular architecture" />
+<img src="https://img.shields.io/badge/Input-Validation-2563EB?style=for-the-badge" alt="Input validation" />
+<img src="https://img.shields.io/badge/Error-Handling-0891B2?style=for-the-badge" alt="Error handling" />
+<img src="https://img.shields.io/badge/Environment-Based-Configuration-0F766E?style=for-the-badge" alt="Environment-based configuration" />
+<img src="https://img.shields.io/badge/Testing_%26-Documentation-475569?style=for-the-badge" alt="Testing and documentation" />
+
+</div>
+
 <details>
-  <summary><b>🔎 More tools and engineering concepts</b></summary>
+  <summary><b>📚 Explore the tools and concepts</b></summary>
   <br />
 
-  **Backend & security:** Mongoose · JWT · bcrypt · OTP verification · Role-Based Access Control (RBAC) · REST API design
+  | Area | Technologies & Concepts |
+  |:--|:--|
+  | Frontend | HTML, CSS, JavaScript, TypeScript, React, Preact, Vite |
+  | Backend | Node.js, Express, PHP, REST API design |
+  | Data | MongoDB, Mongoose, MySQL |
+  | Authentication & Security | JWT, bcrypt, OTP verification, Role-Based Access Control (RBAC) |
+  | Real-Time & Integrations | Socket.IO, Gemini API, third-party API integrations |
+  | Developer Workflow | Git, GitHub, GitHub Actions, Postman, VS Code, Vercel |
+  | Engineering Practices | Modular architecture, input validation, error handling, environment-based configuration, testing, documentation |
 
-  **Application capabilities:** Socket.IO · Gemini API · Third-party API integrations · Real-time communication
-
-  **Practices:** Modular architecture · Input validation · Error handling · Environment-based configuration · Documentation · Testing
 </details>
 
 ---
