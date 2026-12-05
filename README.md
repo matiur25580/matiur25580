@@ -164,16 +164,16 @@ A selection of larger projects that reflect the domains and engineering challeng
 
 <p align="center">
   <a href="https://github.com/matiur25580">
-    <img width="49%" src="https://github-readme-stats-sigma-five.vercel.app/api?username=matiur25580&show_icons=true&hide_border=true&rank_icon=github&theme=github_dark" alt="GitHub profile statistics" />
+    <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=matiur25580&theme=github_dark" alt="GitHub profile statistics" />
   </a>
   <a href="https://github.com/matiur25580?tab=repositories">
-    <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=matiur25580&theme=github_dark" alt="Most used programming languages based on commit activity" />
+    <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=matiur25580&theme=github_dark" alt="Programming language distribution across public repositories" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/matiur25580">
-    <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=matiur25580&theme=github-compact&hide_border=true&area=true" alt="GitHub contribution activity graph" />
+    <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=matiur25580&theme=github-compact&hide_border=true&area=true" alt="GitHub contribution activity graph" />
   </a>
 </p>
 
