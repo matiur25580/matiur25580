@@ -167,8 +167,12 @@ A selection of larger projects that reflect the domains and engineering challeng
     <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=matiur25580&theme=github_dark" alt="GitHub profile statistics" />
   </a>
   <a href="https://github.com/matiur25580?tab=repositories">
-    <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=matiur25580&theme=github_dark" alt="Programming language distribution across public repositories" />
+    <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=matiur25580&theme=github_dark" alt="All detected programming languages across repositories, with each language's share of repositories" />
   </a>
+</p>
+
+<p align="center">
+  <sub><b>Language breakdown:</b> The card above groups repositories by their detected primary programming language and shows each language's share. Languages with no detectable source code may not appear.</sub>
 </p>
 
 <p align="center">
