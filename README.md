@@ -156,14 +156,30 @@ A selection of larger projects that reflect the domains and engineering challeng
 
 ## 📊 GitHub at a Glance
 
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=matiur25580&show_icons=true&hide_border=true&rank_icon=github&bg_color=0B1220&title_color=60A5FA&icon_color=2DD4BF&text_color=E2E8F0" alt="GitHub profile statistics" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=matiur25580&layout=compact&hide_border=true&bg_color=0B1220&title_color=60A5FA&text_color=E2E8F0" alt="Most used programming languages" />
-</div>
+<p align="center">
+  <a href="https://github.com/matiur25580">
+    <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=matiur25580&theme=github_dark" alt="GitHub profile overview and contribution summary" />
+  </a>
+</p>
 
-<div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=matiur25580&bg_color=0B1220&color=60A5FA&line=2DD4BF&point=FFFFFF&area=true&hide_border=true" alt="GitHub contribution activity graph" />
-</div>
+<p align="center">
+  <a href="https://github.com/matiur25580">
+    <img width="49%" src="https://github-readme-stats-sigma-five.vercel.app/api?username=matiur25580&show_icons=true&hide_border=true&rank_icon=github&theme=github_dark" alt="GitHub profile statistics" />
+  </a>
+  <a href="https://github.com/matiur25580?tab=repositories">
+    <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=matiur25580&theme=github_dark" alt="Most used programming languages based on commit activity" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/matiur25580">
+    <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=matiur25580&theme=github-compact&hide_border=true&area=true" alt="GitHub contribution activity graph" />
+  </a>
+</p>
+
+<p align="center">
+  <sub>Stats and language insights are generated from public GitHub activity. If an external chart service is temporarily unavailable, use the cards above to open my GitHub profile and repositories.</sub>
+</p>
 
 ---
 
