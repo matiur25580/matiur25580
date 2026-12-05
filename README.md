@@ -5,7 +5,7 @@
 
 <div align="center">
 
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:312E81,45:1D4ED8,100:0891B2&text=Matiur%20Rahaman&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=FULL-STACK%20DEVELOPER%20%7C%20BUILDING%20MEANINGFUL%20DIGITAL%20PRODUCTS&descSize=13&descAlignY=62&animation=fadeIn" alt="Matiur Rahaman — Full-Stack Developer" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=245&color=0:0F172A,45:1D4ED8,100:0891B2&text=Matiur%20Rahaman&font=Montserrat&fontSize=64&fontColor=FFFFFF&fontAlignY=40&desc=FULL-STACK%20DEVELOPER%20%7C%20BUILDING%20MEANINGFUL%20DIGITAL%20PRODUCTS&descSize=14&descAlignY=64&animation=fadeIn" alt="Matiur Rahaman — Full-Stack Developer" />
 
   <h3>Turning ideas into useful, reliable and thoughtfully designed web experiences.</h3>
 
