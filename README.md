@@ -1,13 +1,13 @@
 <!--
   Profile README for @matiur25580
-  Keep this page focused on verified skills, real projects, and clear contact links.
+  Focus: verified technologies, real projects, and clear learning direction.
 -->
 
 <div align="center">
 
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=245&color=0:0F172A,45:1D4ED8,100:0891B2&text=Matiur%20Rahaman&font=Montserrat&fontSize=64&fontColor=FFFFFF&fontAlignY=40&desc=FULL-STACK%20DEVELOPER%20%7C%20BUILDING%20MEANINGFUL%20DIGITAL%20PRODUCTS&descSize=14&descAlignY=64&animation=fadeIn" alt="Matiur Rahaman — Full-Stack Developer" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=245&color=0:0F172A,45:1D4ED8,100:0891B2&text=Matiur%20Rahaman&font=Montserrat&fontSize=64&fontColor=FFFFFF&fontAlignY=40&desc=FULL-STACK%20MERN%20DEVELOPER%20%7C%20BUILDING%20MEANINGFUL%20DIGITAL%20PRODUCTS&descSize=14&descAlignY=64&animation=fadeIn" alt="Matiur Rahaman — Full-Stack Developer" />
 
-  <h3>Turning ideas into useful, reliable and thoughtfully designed web experiences.</h3>
+  <h3>Building useful, reliable and thoughtfully engineered web applications.</h3>
 
   <p>
     <a href="https://developer-portfolio-client.vercel.app"><img src="https://img.shields.io/badge/🌐_Portfolio-Visit-2563EB?style=for-the-badge" alt="Portfolio" /></a>
@@ -27,15 +27,15 @@
 
 ## 👋 About Me
 
-I'm **Matiur Rahaman**, a Full-Stack Developer who enjoys building practical web applications from the interface to the data layer. I work with modern JavaScript technologies to create responsive frontends, structured backend services and maintainable database-driven systems.
+I'm **Matiur Rahaman**, a Full-Stack Developer focused on building practical web applications across the frontend, backend and data layers. I work primarily with the **MERN stack** and TypeScript, and enjoy turning complex requirements into clear application workflows.
 
-I care about more than getting a feature to work. I value readable code, thoughtful user experience, clear API contracts, secure access patterns and documentation that helps a project grow.
+I care about more than getting a feature to work. I value readable code, thoughtful user experience, maintainable architecture, secure access patterns, clear API contracts and useful documentation.
 
 - 💻 Building full-stack applications with **React, TypeScript, Node.js and Express**
 - 🧩 Designing REST APIs, data models and end-to-end application workflows
 - 🔐 Exploring authentication, authorization, multi-tenancy and secure application design
 - ⚙️ Interested in real-time features, integrations and maintainable software architecture
-- 🌱 Continuously learning, experimenting and improving through hands-on projects
+- 🌱 Expanding my database and backend toolkit with **PostgreSQL and Supabase**
 
 ## 🧰 Technology Stack
 
@@ -48,7 +48,7 @@ I care about more than getting a feature to work. I value readable code, thought
 <img src="https://skillicons.dev/icons?i=nodejs,express,php&theme=dark" alt="Node.js, Express and PHP" />
 
 <p><b>🗄️ Databases & Data Layer</b></p>
-<img src="https://skillicons.dev/icons?i=mongodb,mysql&theme=dark" alt="MongoDB and MySQL" />
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,supabase&theme=dark" alt="MongoDB, MySQL, PostgreSQL and Supabase" />
 
 <p><b>🛠️ Developer Tools & Platforms</b></p>
 <img src="https://skillicons.dev/icons?i=git,github,githubactions,postman,vercel,vscode&theme=dark" alt="Git, GitHub, GitHub Actions, Postman, Vercel and Visual Studio Code" />
@@ -81,7 +81,7 @@ I care about more than getting a feature to work. I value readable code, thought
 </div>
 
 <details>
-  <summary><b>📚 Explore the tools and concepts</b></summary>
+  <summary><b>📚 Explore technologies and learning focus</b></summary>
   <br />
 
   | Area | Technologies & Concepts |
@@ -93,6 +93,9 @@ I care about more than getting a feature to work. I value readable code, thought
   | Real-Time & Integrations | Socket.IO, Gemini API, third-party API integrations |
   | Developer Workflow | Git, GitHub, GitHub Actions, Postman, VS Code, Vercel |
   | Engineering Practices | Modular architecture, input validation, error handling, environment-based configuration, testing, documentation |
+  | **Currently learning** | **Supabase, PostgreSQL, SQL, Supabase Auth, Row Level Security (RLS), Storage and Realtime** |
+
+  **Learning note:** Supabase and PostgreSQL are part of my current learning path. They complement my primary MERN/MongoDB focus; this profile does not imply that existing MERN projects have been migrated to Supabase.
 
 </details>
 
@@ -100,7 +103,7 @@ I care about more than getting a feature to work. I value readable code, thought
 
 ## 🚀 Featured Projects
 
-A selection of larger projects that reflect the domains and engineering challenges I enjoy exploring. Each project is developed iteratively; please check its repository README for the current implementation status and setup instructions.
+A selection of larger projects that reflect the domains and engineering challenges I enjoy exploring. Projects evolve over time; please check each repository README for its current implementation status, available features and setup instructions.
 
 <table>
   <tr>
@@ -167,22 +170,18 @@ A selection of larger projects that reflect the domains and engineering challeng
     <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=matiur25580&theme=github_dark" alt="GitHub profile statistics" />
   </a>
   <a href="https://github.com/matiur25580?tab=repositories">
-    <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=matiur25580&theme=github_dark" alt="All detected programming languages across repositories, with each language's share of repositories" />
+    <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=matiur25580&theme=github_dark" alt="Detected programming-language distribution across repositories" />
   </a>
 </p>
 
 <p align="center">
-  <sub><b>Language breakdown:</b> The card above groups repositories by their detected primary programming language and shows each language's share. Languages with no detectable source code may not appear.</sub>
+  <sub>Language breakdowns are generated from public repository data and may not represent every language or private contribution.</sub>
 </p>
 
 <p align="center">
   <a href="https://github.com/matiur25580">
     <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=matiur25580&theme=github-compact&hide_border=true&area=true" alt="GitHub contribution activity graph" />
   </a>
-</p>
-
-<p align="center">
-  <sub>Stats and language insights are generated from public GitHub activity. If an external chart service is temporarily unavailable, use the cards above to open my GitHub profile and repositories.</sub>
 </p>
 
 ---
