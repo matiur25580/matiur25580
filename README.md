@@ -80,6 +80,31 @@ I care about more than getting a feature to work. I value readable code, thought
 
 </div>
 
+## 🐘 Expanding My Backend & Database Toolkit
+
+Alongside my core **MERN stack**, I'm actively learning **PostgreSQL and Supabase** to broaden my approach to data modelling and backend development.
+
+<div align="center">
+
+<a href="https://www.postgresql.org/"><img src="https://img.shields.io/badge/PostgreSQL-Relational_Database-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" /></a>
+<a href="https://supabase.com/"><img src="https://img.shields.io/badge/Supabase-Backend_Platform-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" /></a>
+<a href="https://supabase.com/docs/guides/database/postgres/row-level-security"><img src="https://img.shields.io/badge/PostgreSQL-RLS_%26_Access_Policies-2563EB?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL row-level security" /></a>
+
+</div>
+
+**Current learning focus**
+
+- **PostgreSQL & SQL** — relational data modelling, queries, joins and constraints.
+- **Supabase Auth** — application authentication and session fundamentals.
+- **Row Level Security (RLS)** — policy-based, row-level data access control.
+- **Supabase Storage** — managed file storage and access policies.
+- **Realtime** — listening to database changes and building responsive experiences.
+- **Edge Functions** — server-side TypeScript functions for application logic.
+
+My goal is to understand when a relational PostgreSQL solution is a better fit, and how Supabase's integrated services can support secure, maintainable applications. **MongoDB remains part of my core MERN toolkit; Supabase is an additional technology I'm currently learning, not a claim that my existing projects have been migrated to it.**
+
+[Supabase Documentation](https://supabase.com/docs) · [PostgreSQL Documentation](https://www.postgresql.org/docs/)
+
 <details>
   <summary><b>📚 Explore technologies and learning focus</b></summary>
   <br />
@@ -88,7 +113,7 @@ I care about more than getting a feature to work. I value readable code, thought
   |:--|:--|
   | Frontend | HTML, CSS, JavaScript, TypeScript, React, Preact, Vite |
   | Backend | Node.js, Express, PHP, REST API design |
-  | Data | MongoDB, Mongoose, MySQL |
+  | Data | MongoDB, Mongoose, MySQL, PostgreSQL (learning) |
   | Authentication & Security | JWT, bcrypt, OTP verification, Role-Based Access Control (RBAC) |
   | Real-Time & Integrations | Socket.IO, Gemini API, third-party API integrations |
   | Developer Workflow | Git, GitHub, GitHub Actions, Postman, VS Code, Vercel |
