@@ -42,10 +42,10 @@ I care about more than getting a feature to work. I value readable code, thought
 <div align="center">
 
 <p><b>💻 Frontend Development</b></p>
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,preact,vite&theme=dark" alt="HTML5, CSS3, JavaScript, TypeScript, React, Preact and Vite" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,vite&theme=dark" alt="HTML5, CSS3, JavaScript, TypeScript, React, Tailwind CSS and Vite" />
 
 <p><b>⚙️ Backend Development</b></p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,php&theme=dark" alt="Node.js, Express and PHP" />
+<img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" alt="Node.js and Express" />
 
 <p><b>🗄️ Databases & Data Layer</b></p>
 <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,supabase&theme=dark" alt="MongoDB, MySQL, PostgreSQL and Supabase" />
@@ -66,7 +66,7 @@ I care about more than getting a feature to work. I value readable code, thought
 
 **🔌 Integrations & Real-Time Features**
 
-<img src="https://img.shields.io/badge/Socket.IO-Real--Time-111827?style=for-the-badge&logo=socketdotio&logoColor=white" alt="Socket.IO" />
+<img src="https://img.shields.io/badge/SSE-Server--Sent_Events-111827?style=for-the-badge" alt="Server-Sent Events" />
 <img src="https://img.shields.io/badge/Gemini_API-AI_Integration-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini API integration" />
 <img src="https://img.shields.io/badge/Third--Party-API_Integrations-0F766E?style=for-the-badge" alt="Third-party API integrations" />
 
@@ -111,14 +111,15 @@ My goal is to understand when a relational PostgreSQL solution is a better fit, 
 
   | Area | Technologies & Concepts |
   |:--|:--|
-  | Frontend | HTML, CSS, JavaScript, TypeScript, React, Preact, Vite |
-  | Backend | Node.js, Express, PHP, REST API design |
-  | Data | MongoDB, Mongoose, MySQL, PostgreSQL (learning) |
-  | Authentication & Security | JWT, bcrypt, OTP verification, Role-Based Access Control (RBAC) |
-  | Real-Time & Integrations | Socket.IO, Gemini API, third-party API integrations |
-  | Developer Workflow | Git, GitHub, GitHub Actions, Postman, VS Code, Vercel |
-  | Engineering Practices | Modular architecture, input validation, error handling, environment-based configuration, testing, documentation |
-  | **Currently learning** | **Supabase, PostgreSQL, SQL, Supabase Auth, Row Level Security (RLS), Storage and Realtime** |
+  | Frontend | HTML, CSS, JavaScript, TypeScript, React, Tailwind CSS, Vite |
+  | Backend | Node.js, Express, REST API design |
+  | Data | MongoDB, Mongoose; PostgreSQL and Supabase (learning) |
+  | Authentication & Security | JWT, bcrypt, refresh-token rotation, HttpOnly cookies, RBAC, tenant-aware authorization |
+  | Real-Time & Integrations | Server-Sent Events (SSE), Gemini API and optional third-party service integrations |
+  | Testing & Delivery | Node.js test runner, Vitest, API integration tests, GitHub Actions, Docker, Docker Compose |
+  | Developer Workflow | Git, GitHub, Postman, VS Code, Vercel |
+  | Engineering Practices | Modular architecture, input validation, error handling, environment-based configuration, testing and documentation |
+  | **Currently learning** | **PostgreSQL, SQL, Supabase Auth, Row Level Security (RLS), Storage and Realtime** |
 
   **Learning note:** Supabase and PostgreSQL are part of my current learning path. They complement my primary MERN/MongoDB focus; this profile does not imply that existing MERN projects have been migrated to Supabase.
 
@@ -128,7 +129,9 @@ My goal is to understand when a relational PostgreSQL solution is a better fit, 
 
 ## 🚀 Featured Projects
 
-A selection of larger projects that reflect the domains and engineering challenges I enjoy exploring. Projects evolve over time; please check each repository README for its current implementation status, available features and setup instructions.
+A selection of projects that demonstrate full-stack workflows, data modelling, access control, testing and domain-focused product design. Implementation maturity differs by repository; the linked README is the source of truth for what is currently merged, what remains in progress and which external services need configuration.
+
+**Implementation transparency:** ForgeOS milestones 1–18 and UrbanGrid milestones 1–6 are merged into their main branches. HireFlow's core candidate/recruiter workflows and automated checks are implemented, while Cloudinary, Gemini and SMTP require valid configuration and separate production verification. SkyPort Atlas still requires external provider activation. TrustSphere's runtime/API integration, cross-tenant security verification and production hardening remain in progress. These projects are portfolio work, not claims of production certification.
 
 <table>
   <tr>
@@ -161,10 +164,10 @@ A selection of larger projects that reflect the domains and engineering challeng
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🏥 <a href="https://github.com/matiur25580/WardPilot">WardPilot</a></h3>
-      <p><b>Hospital Operations Platform</b></p>
-      <p>Hospital capacity and operations workflows for facilities, beds, patient flow, workforce shifts and critical inventory.</p>
-      <p><sub>React · TypeScript · Node.js · Express · MongoDB</sub></p>
+      <h3>🤝 <a href="https://github.com/matiur25580/ats-recruitment">HireFlow</a></h3>
+      <p><b>AI-Assisted Applicant Tracking System</b></p>
+      <p>Candidate and recruiter workflows for profiles, private resumes, job discovery, applications, hiring pipelines and advisory resume-to-job analysis.</p>
+      <p><sub>React 19 · TypeScript · Tailwind CSS · Node.js · Express · MongoDB</sub></p>
     </td>
     <td width="50%" valign="top">
       <h3>🏙️ <a href="https://github.com/matiur25580/UrbanGrid">UrbanGrid</a></h3>
